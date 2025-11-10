@@ -8,7 +8,7 @@ use App\Models\Designation;
 use App\Models\JobType;
 use App\Models\Skill;
 use App\Models\JobInfo;
-
+ 
 class JobController extends Controller
 {
     /**
